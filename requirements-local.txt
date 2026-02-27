@@ -1,0 +1,6 @@
+transformers>=4.49
+datasets>=3.3
+evaluate>=0.4.3
+sacrebleu>=2.5
+accelerate>=1.4
+sentencepiece>=0.2

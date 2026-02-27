@@ -1,0 +1,30 @@
+name: akkadian-kaggle
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pandas>=2.2
+  - numpy>=1.26
+  - pyarrow>=18
+  - pyyaml>=6
+  - tqdm>=4.67
+  - scikit-learn>=1.6
+  - jupyterlab
+  - pytorch>=2.5
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.4
+  - pip:
+      - transformers>=4.49
+      - datasets>=3.3
+      - accelerate>=1.4
+      - evaluate>=0.4.3
+      - sacrebleu>=2.5
+      - sentencepiece>=0.2
+      - kaggle>=1.7
+      - notebook
+      - rich>=13.9
+      - typer>=0.15
